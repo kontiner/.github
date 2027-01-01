@@ -11,6 +11,7 @@
 | --- | --- |
 | [kontiner](https://github.com/kontiner/kontiner) | The orchestrator, the `kt` command, the Go SDK, and the GitHub Action for deploys |
 | [kontiner-portal](https://github.com/kontiner/kontiner-portal) | A web portal for one cluster |
+| [kontiner-cargo](https://github.com/kontiner/kontiner/blob/main/docs/cargo.md) | An API, with MCP, to deploy applications from GitHub (in development) |
 | [kontiner-messman](https://github.com/kontiner/kontiner-messman) | Log checks and disk cleanup for a host |
 | [demo-kontiner](https://github.com/kontiner/demo-kontiner) | A sample e-commerce app, deployed with GitHub Actions |
 
